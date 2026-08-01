@@ -5,7 +5,7 @@
 
 ## 项目速览
 
-- 路径：`./01-paibao-pulseagent/n8n-nodes-pulseagent`
+- 路径：`~/_projects_by_logic/01-paibao-pulseagent/n8n-nodes-pulseagent`
 - 技术栈：Node.js + TypeScript
 - 远程：https://github.com/iPythoning/n8n-nodes-pulseagent.git
 - 当前分支：`main`
