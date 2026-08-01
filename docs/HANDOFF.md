@@ -11,6 +11,32 @@
 - 当前分支：`main`
 - 最后活动：2026-07-31
 
+## 仓库速览（自动提取，供冷启动）
+
+
+
+
+
+
+> 以下内容由 `agents-enrich-handoff.py` 从**本仓库文件**自动提取，只含事实，不含推测。
+> 「当前目标 / 下一步」仍需人工填写——脚本无法知道你这轮要做什么。
+
+### 这是什么
+
+[n8n](https://n8n.io/) community node for [PulseAgent](https://pulseagent.io) — an AI-powered digital workforce platform.
+
+（package.json 描述：n8n community node for PulseAgent - AI-powered digital workforce platform）
+
+### 常用命令（来自 package.json / Makefile）
+
+`npm run dev`　`npm run build`　`npm run lint`
+
+### 目录与文件构成
+
+顶层：`AGENTS.md`、`CHANGELOG.md`、`CLAUDE.md`、`GEMINI.md`、`README.md`、`cliff.toml`、`credentials/`、`docs/`、`gulpfile.js`、`nodes/`、`package.json`、`tsconfig.json`
+
+主要文件类型：`.md` × 9、`.ts` × 4、`.json` × 2、`.toml` × 1、`.js` × 1、`.svg` × 1
+
 ## 如何验证（基线，动手前先跑一次）
 
 - 类型：`npm exec tsc --noEmit`
