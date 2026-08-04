@@ -5,3 +5,8 @@ dist/
 *.d.ts
 !gulpfile.js
 .DS_Store
+
+# 密钥永不入库
+.env
+.env.*
+!.env.example
